@@ -1,0 +1,416 @@
+/* ============================================================
+   src/public/shared/css/layout.css
+   Responsive App Shell: Collapsible Sidebar (Desktop/Tablet/iPad) + Hamburger Drawer (Mobile)
+   Uses ONLY Design Tokens from tokens.css
+   ============================================================ */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family-base);
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    margin: 0;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+}
+
+.app-shell {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* ---------------- Sidebar (Desktop & Tablet / iPad >= 768px) ---------------- */
+.app-sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: var(--layout-sidebar-width);
+    background-color: var(--color-surface);
+    border-right: 1px solid var(--color-border);
+    display: flex;
+    flex-direction: column;
+    z-index: 1040;
+    transition: width 0.22s ease, transform 0.25s ease;
+}
+
+.sidebar-header {
+    height: var(--layout-topbar-height);
+    padding: 0 var(--space-md);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--color-border);
+    gap: 10px;
+}
+
+.sidebar-brand {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    text-decoration: none;
+    color: var(--color-primary);
+    font-weight: 700;
+    font-size: 1.05rem;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.brand-icon-box {
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+    border-radius: var(--radius-md);
+    background-color: var(--color-primary);
+    color: var(--color-on-primary);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.15rem;
+}
+
+.sidebar-toggle-btn {
+    width: 34px;
+    height: 34px;
+    min-width: 34px;
+    border: 1px solid var(--color-border);
+    background-color: var(--color-surface);
+    color: var(--color-text-muted);
+    border-radius: var(--radius-sm);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.sidebar-toggle-btn:hover {
+    background-color: var(--color-primary-soft);
+    color: var(--color-primary);
+    border-color: var(--color-primary-tint);
+}
+
+.sidebar-nav {
+    flex: 1;
+    overflow-y: auto;
+    padding: var(--space-md) 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.nav-section-label {
+    font-size: 0.74rem;
+    font-weight: 600;
+    color: var(--color-text-muted);
+    padding: 10px 12px 6px;
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+.sidebar-link {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    padding: 11px 14px;
+    border-radius: var(--radius-md);
+    color: var(--color-text-secondary);
+    text-decoration: none;
+    font-size: 0.94rem;
+    font-weight: 500;
+    white-space: nowrap;
+    overflow: hidden;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.sidebar-link i {
+    font-size: 1.15rem;
+    min-width: 22px;
+    text-align: center;
+    color: var(--color-text-muted);
+    transition: color 0.15s ease;
+}
+
+.sidebar-link:hover {
+    background-color: var(--color-primary-soft);
+    color: var(--color-primary);
+}
+
+.sidebar-link:hover i {
+    color: var(--color-primary);
+}
+
+.sidebar-link.active {
+    background-color: var(--color-primary);
+    color: var(--color-on-primary);
+    font-weight: 600;
+}
+
+.sidebar-link.active i {
+    color: var(--color-on-primary);
+}
+
+.sidebar-footer {
+    padding: 14px;
+    border-top: 1px solid var(--color-border);
+}
+
+.btn-sidebar-logout {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    padding: 10px 14px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--color-danger-border);
+    background-color: var(--color-danger-soft);
+    color: var(--color-danger);
+    font-size: 0.92rem;
+    font-weight: 500;
+    cursor: pointer;
+    white-space: nowrap;
+    overflow: hidden;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.btn-sidebar-logout:hover {
+    background-color: var(--color-danger-hover);
+}
+
+.btn-sidebar-logout i {
+    font-size: 1.1rem;
+    min-width: 22px;
+    text-align: center;
+}
+
+/* ---------------- Collapsed Sidebar State (Desktop & Tablet/iPad) ---------------- */
+body.sidebar-collapsed .app-sidebar {
+    width: var(--layout-sidebar-collapsed);
+}
+
+body.sidebar-collapsed .app-main-wrapper {
+    margin-left: var(--layout-sidebar-collapsed);
+    width: calc(100% - var(--layout-sidebar-collapsed));
+}
+
+body.sidebar-collapsed .sidebar-brand,
+body.sidebar-collapsed .sidebar-brand-text,
+body.sidebar-collapsed .sidebar-link-text,
+body.sidebar-collapsed .nav-section-label {
+    display: none;
+}
+
+body.sidebar-collapsed .sidebar-header {
+    padding: 0 var(--space-sm);
+    justify-content: center;
+}
+
+body.sidebar-collapsed .sidebar-nav {
+    padding: var(--space-md) var(--space-sm);
+}
+
+body.sidebar-collapsed .sidebar-link,
+body.sidebar-collapsed .btn-sidebar-logout {
+    justify-content: center;
+    padding: var(--space-sm);
+}
+
+/* ---------------- Main Wrapper & Topbar ---------------- */
+.app-main-wrapper {
+    margin-left: var(--layout-sidebar-width);
+    width: calc(100% - var(--layout-sidebar-width));
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    transition: margin-left 0.22s ease, width 0.22s ease;
+}
+
+.app-topbar {
+    position: sticky;
+    top: 0;
+    z-index: 1020;
+    height: var(--layout-topbar-height);
+    background-color: var(--color-surface);
+    border-bottom: 1px solid var(--color-border);
+    padding: 0 var(--space-page-desktop-x);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.topbar-left {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-width: 0;
+}
+
+.topbar-title {
+    margin: 0;
+    font-size: 1.18rem;
+    font-weight: 700;
+    color: var(--color-text);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.mobile-menu-btn {
+    display: none;
+    width: 40px;
+    height: 40px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--color-border);
+    background-color: var(--color-surface);
+    color: var(--color-primary);
+    align-items: center;
+    justify-content: center;
+    font-size: 1.35rem;
+    cursor: pointer;
+}
+
+.mobile-close-btn {
+    display: none;
+}
+
+.topbar-user {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    padding: var(--space-xs) var(--space-sm);
+    border-radius: var(--radius-md);
+    background-color: var(--color-primary-soft);
+    border: 1px solid var(--color-primary-tint);
+}
+
+.user-avatar {
+    width: 34px;
+    height: 34px;
+    border-radius: var(--radius-sm);
+    background-color: var(--color-primary);
+    color: var(--color-on-primary);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+}
+
+.user-meta {
+    line-height: 1.25;
+}
+
+.user-name {
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--color-text);
+}
+
+.user-role {
+    font-size: 0.74rem;
+    color: var(--color-primary);
+    font-weight: 500;
+}
+
+/* ---------------- Main Content Area (Generous Spacing) ---------------- */
+.app-content {
+    flex: 1;
+    padding: var(--space-page-desktop-y) var(--space-page-desktop-x) 44px;
+    max-width: var(--layout-max-width);
+    width: 100%;
+    margin: 0 auto;
+}
+
+.sidebar-backdrop {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: var(--color-overlay);
+    z-index: 1035;
+}
+
+.sidebar-backdrop.show {
+    display: block;
+}
+
+/* ---------------- Tablet / iPad (768px - 1024px) ---------------- */
+@media (max-width: 1024px) and (min-width: 768px) {
+    .app-topbar {
+        padding: 0 var(--space-page-tablet);
+    }
+
+    .app-content {
+        padding: var(--space-page-tablet) var(--space-page-tablet) 36px;
+    }
+}
+
+/* ---------------- Mobile (< 768px): Hamburger Drawer ---------------- */
+@media (max-width: 767.98px) {
+    .app-sidebar {
+        width: 280px !important;
+        transform: translateX(-100%);
+        box-shadow: var(--shadow-md);
+    }
+
+    body.mobile-menu-open .app-sidebar {
+        transform: translateX(0);
+    }
+
+    body.sidebar-collapsed .sidebar-brand,
+    body.sidebar-collapsed .sidebar-brand-text,
+    body.sidebar-collapsed .sidebar-link-text,
+    body.sidebar-collapsed .nav-section-label {
+        display: flex;
+    }
+
+    body.sidebar-collapsed .sidebar-header {
+        justify-content: space-between;
+        padding: 0 var(--space-md);
+    }
+
+    body.sidebar-collapsed .sidebar-link,
+    body.sidebar-collapsed .btn-sidebar-logout {
+        justify-content: flex-start;
+        padding: 11px 14px;
+    }
+
+    .app-main-wrapper,
+    body.sidebar-collapsed .app-main-wrapper {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .mobile-menu-btn,
+    .mobile-close-btn {
+        display: inline-flex;
+    }
+
+    .desktop-collapse-btn {
+        display: none;
+    }
+
+    .app-topbar {
+        height: 62px;
+        padding: 0 var(--space-page-mobile-x);
+    }
+
+    .topbar-title {
+        font-size: 1.05rem;
+    }
+
+    .user-meta {
+        display: none;
+    }
+
+    .topbar-user {
+        padding: 5px;
+    }
+
+    .app-content {
+        padding: var(--space-page-mobile-y) var(--space-page-mobile-x) 36px;
+    }
+}

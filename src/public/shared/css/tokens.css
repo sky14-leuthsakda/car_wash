@@ -1,0 +1,82 @@
+/* ============================================================
+   src/public/shared/css/tokens.css
+   SINGLE SOURCE OF TRUTH — Design Token System (Blue & White)
+   ກົດເຫຼັກ: ທຸກໄຟລ໌ CSS/Feature ຕ້ອງໃຊ້ var(--...) ຈາກໄຟລ໌ນີ້ເທົ່ານັ້ນ
+   ============================================================ */
+
+:root {
+    /* ---------- Brand & Primary Blue Palette ---------- */
+    --color-primary: #1d4ed8;
+    --color-primary-hover: #1e40af;
+    --color-primary-dark: #1e3a8a;
+    --color-primary-light: #2563eb;
+    --color-primary-soft: #eff6ff;
+    --color-primary-tint: #dbeafe;
+    --color-primary-focus-ring: rgba(37, 99, 235, 0.16);
+
+    /* ---------- Neutral & Surface Palette ---------- */
+    --color-surface: #ffffff;
+    --color-surface-subtle: #f8fbff;
+    --color-bg: #f8fafc;
+    --color-border: #e2e8f0;
+    --color-border-light: #f1f5f9;
+    --color-text: #0f172a;
+    --color-text-secondary: #334155;
+    --color-text-muted: #64748b;
+    --color-on-primary: #ffffff;
+    --color-on-primary-muted: rgba(255, 255, 255, 0.82);
+    --color-on-primary-soft: rgba(255, 255, 255, 0.14);
+    --color-on-primary-border: rgba(255, 255, 255, 0.22);
+    --color-overlay: rgba(15, 23, 42, 0.45);
+
+    /* ---------- Semantic Status Palette ---------- */
+    --color-success: #16a34a;
+    --color-success-soft: #f0fdf4;
+    --color-success-border: #bbf7d0;
+
+    --color-warning: #d97706;
+    --color-warning-soft: #fffbeb;
+    --color-warning-border: #fde68a;
+
+    --color-danger: #dc2626;
+    --color-danger-soft: #fef2f2;
+    --color-danger-hover: #fee2e2;
+    --color-danger-border: #fecaca;
+
+    /* ---------- Skeleton Loading Tokens ---------- */
+    --color-skeleton-base: #e2e8f0;
+    --color-skeleton-shine: #f1f5f9;
+
+    /* ---------- Typography ---------- */
+    --font-family-base: 'Noto Sans Lao', sans-serif;
+
+    /* ---------- Spacing Tokens (Generous, Never Cramped) ---------- */
+    --space-xs: 6px;
+    --space-sm: 12px;
+    --space-md: 18px;
+    --space-lg: 24px;
+    --space-xl: 32px;
+    --space-page-desktop-x: 32px;
+    --space-page-desktop-y: 28px;
+    --space-page-tablet: 24px;
+    --space-page-mobile-x: 16px;
+    --space-page-mobile-y: 20px;
+
+    /* ---------- Layout Dimensions ---------- */
+    --layout-sidebar-width: 268px;
+    --layout-sidebar-collapsed: 80px;
+    --layout-topbar-height: 68px;
+    --layout-max-width: 1440px;
+
+    /* ---------- Border Radius ---------- */
+    --radius-sm: 8px;
+    --radius-md: 10px;
+    --radius-lg: 14px;
+    --radius-xl: 18px;
+    --radius-pill: 9999px;
+
+    /* ---------- Shadows ---------- */
+    --shadow-sm: 0 2px 10px rgba(15, 23, 42, 0.04);
+    --shadow-md: 0 10px 25px rgba(15, 23, 42, 0.08);
+    --shadow-lg: 0 18px 42px rgba(29, 78, 216, 0.12);
+}

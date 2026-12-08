@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="lo">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ເຂົ້າສູ່ລະບົບ — ລະບົບຈັດການຮ້ານລ້າງລົດ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Lao:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" crossorigin="anonymous">
+    <link rel="stylesheet" href="/public/shared/css/tokens.css">
+    <link rel="stylesheet" href="/public/shared/css/layout.css">
+    <link rel="stylesheet" href="/public/shared/css/components.css">
+</head>
+<body>
+    <main class="auth-split-wrapper">
+        <div class="auth-split-card">
+            <!-- ຝັ່ງຊ້າຍ (50% Desktop/Tablet): Logo ຢູ່ Header ເທິງ, ເນື້ອຫາກາງສົມດຸນ, Footer ລຸ່ມ -->
+            <section class="auth-brand-panel">
+                <header class="auth-brand-header">
+                    <div class="auth-brand-logo">
+                        <i class="bi bi-droplet-fill"></i>
+                    </div>
+                    <div>
+                        <div class="fw-bold fs-5" data-i18n="brand_name">ລະບົບຈັດການຮ້ານລ້າງລົດ</div>
+                        <div class="small auth-brand-subtitle" data-i18n="brand_tagline">ລະບົບບໍລິຫານຈັດການຄົບວົງຈອນ</div>
+                    </div>
+                </header>
+
+                <div class="auth-brand-body">
+                    <h2 class="auth-brand-heading" data-i18n="hero_title">ບໍລິຫານຈັດການຮ້ານລ້າງລົດຄົບວົງຈອນໃນລະບົບດຽວ</h2>
+                    <p class="auth-brand-subtitle mb-0" data-i18n="hero_desc">
+                        ອອກແບບມາເພື່ອຊ່ວຍໃຫ້ເຈົ້າຂອງຮ້ານ ແລະ ພະນັກງານຈັດການຄິວລ້າງລົດ,
+                        ຕິດຕາມຈຸດບໍລິການຜ່ານແຜນທີ່, ອອກໃບບິນ ແລະ ວິເຄາະລາຍຮັບໄດ້ຢ່າງວ່ອງໄວ ແລະ ປອດໄພ.
+                    </p>
+
+                    <ul class="auth-feature-list">
+                        <li class="auth-feature-item">
+                            <span class="auth-feature-icon"><i class="bi bi-geo-alt-fill"></i></span>
+                            <div>
+                                <div class="auth-feature-title" data-i18n="feat_map_title">ແຜນທີ່ຈຸດບໍລິການລ້າງລົດ</div>
+                                <div class="auth-feature-desc" data-i18n="feat_map_desc">ປັກໝຸດພິກັດສາຂາ, ເບິ່ງສະຖານະຄິວ ແລະ ນຳທາງໄປສາຂາໄດ້ທັນທີ</div>
+                            </div>
+                        </li>
+                        <li class="auth-feature-item">
+                            <span class="auth-feature-icon"><i class="bi bi-receipt-cutoff"></i></span>
+                            <div>
+                                <div class="auth-feature-title" data-i18n="feat_bill_title">ອອກໃບບິນ ແລະ ຊຳລະເງິນຄົບວົງຈອນ</div>
+                                <div class="auth-feature-desc" data-i18n="feat_bill_desc">ຕິດຕາມສະຖານະລ້າງລົດ, ຮັບຊຳລະເງິນສົດ ໂອນ ຫຼື ບັດ ແລະ ພິມໃບບິນ</div>
+                            </div>
+                        </li>
+                        <li class="auth-feature-item">
+                            <span class="auth-feature-icon"><i class="bi bi-shield-check"></i></span>
+                            <div>
+                                <div class="auth-feature-title" data-i18n="feat_rbac_title">ລະບົບກຳນົດສິດທິຜູ້ໃຊ້</div>
+                                <div class="auth-feature-desc" data-i18n="feat_rbac_desc">ແບ່ງສິດທິຕາມບົດບາດ ຜູ້ດູແລລະບົບ, ຜູ້ຈັດການ ແລະ ພະນັກງານໜ້າຮ້ານ</div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <footer class="auth-brand-footer d-flex align-items-center gap-2">
+                    <i class="bi bi-lock-fill"></i>
+                    <span data-i18n="brand_footer">ການເຊື່ອມຕໍ່ປອດໄພດ້ວຍລະບົບຢືນຢັນຕົວຕົນ ແລະ ສິດທິການເຂົ້າເຖິງ</span>
+                </footer>
+            </section>
+
+            <!-- ຝັ່ງຂວາ (50% Desktop/Tablet | 100% Frameless Mobile) -->
+            <section class="auth-form-panel">
+                <!-- ແຖບປຸ່ມເທິງຂວາ: ເລືອກພາສາ (ລາວ / English) & ຕິດຕໍ່ຜູ້ດູແລລະບົບ -->
+                <div class="auth-topbar-tools">
+                    <div class="dropdown">
+                        <button type="button" class="auth-tool-btn dropdown-toggle" id="btnLangDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="bi bi-globe2"></i>
+                            <span id="currentLangLabel">ລາວ</span>
+                        </button>
+                        <ul class="dropdown-menu dropdown-menu-end shadow-sm border">
+                            <li>
+                                <button type="button" class="dropdown-item d-flex align-items-center justify-content-between gap-3 lang-option" data-lang="lo">
+                                    <span>ພາສາລາວ</span>
+                                    <i class="bi bi-check2 text-primary-token d-none" data-check="lo"></i>
+                                </button>
+                            </li>
+                            <li>
+                                <button type="button" class="dropdown-item d-flex align-items-center justify-content-between gap-3 lang-option" data-lang="en">
+                                    <span>English</span>
+                                    <i class="bi bi-check2 text-primary-token d-none" data-check="en"></i>
+                                </button>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <button type="button" class="auth-tool-btn" id="btnToggleSupportChat" aria-controls="supportChatWidget" aria-expanded="false">
+                        <i class="bi bi-headset"></i>
+                        <span data-i18n="support_btn">ຕິດຕໍ່ຜູ້ດູແລລະບົບ</span>
+                    </button>
+                </div>
+
+                <!-- ສ່ວນກາງ: ຟອມເຂົ້າສູ່ລະບົບ -->
+                <div class="auth-form-center">
+                    <div class="auth-form-inner">
+                        <!-- ໂລໂກ້ຢູ່ກາງ ສະແດງສະເພາະໜ້າຈໍ Mobile (ສະອາດ ບໍ່ມີຂໍ້ຄວາມຊ້ອນ) -->
+                        <div class="auth-mobile-brand">
+                            <div class="auth-mobile-logo">
+                                <i class="bi bi-droplet-fill"></i>
+                            </div>
+                            <div class="fw-bold fs-5 auth-heading" data-i18n="brand_name">ລະບົບຈັດການຮ້ານລ້າງລົດ</div>
+                        </div>
+
+                        <!-- ຫົວຂໍ້ຟອມ: ຊິດຊ້າຍ (Left) ຕົງກັບ Label Input ທັງ Desktop & Mobile -->
+                        <div class="mb-4 auth-form-heading-wrap">
+                            <h1 class="h4 auth-heading mb-1" data-i18n="login_title">ເຂົ້າສູ່ລະບົບ</h1>
+                            <p class="auth-subtext small mb-0" data-i18n="login_subtitle">ກະລຸນາປ້ອນຊື່ຜູ້ໃຊ້ ແລະ ລະຫັດຜ່ານຂອງທ່ານເພື່ອດຳເນີນການຕໍ່</p>
+                        </div>
+
+                        <div id="loginError" class="alert alert-danger d-none align-items-center gap-2 py-2 px-3 small mb-3" role="alert">
+                            <i class="bi bi-exclamation-circle-fill"></i>
+                            <span id="loginErrorText"></span>
+                        </div>
+
+                        <form id="loginForm" novalidate>
+                            <div class="mb-3">
+                                <label for="username" class="form-label fw-medium small auth-heading" data-i18n="username_label">ຊື່ຜູ້ໃຊ້</label>
+                                <div class="input-group" id="usernameGroup">
+                                    <span class="input-group-text bg-white text-primary-token border-end-0">
+                                        <i class="bi bi-person"></i>
+                                    </span>
+                                    <input type="text" id="username" name="username" class="form-control border-start-0"
+                                           placeholder="ປ້ອນຊື່ຜູ້ໃຊ້ຂອງທ່ານ" autocomplete="username" required>
+                                </div>
+                            </div>
+
+                            <div class="mb-4">
+                                <label for="password" class="form-label fw-medium small auth-heading" data-i18n="password_label">ລະຫັດຜ່ານ</label>
+                                <div class="input-group" id="passwordGroup">
+                                    <span class="input-group-text bg-white text-primary-token border-end-0">
+                                        <i class="bi bi-lock"></i>
+                                    </span>
+                                    <input type="password" id="password" name="password" class="form-control border-start-0 border-end-0"
+                                           placeholder="ປ້ອນລະຫັດຜ່ານຂອງທ່ານ" autocomplete="current-password" required>
+                                    <button type="button" class="btn password-toggle-btn" id="btnTogglePassword" aria-label="ສະແດງ ຫຼື ເຊື່ອງລະຫັດຜ່ານ">
+                                        <i class="bi bi-eye" id="togglePasswordIcon"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <button type="submit" id="btnSubmit" class="btn btn-primary w-100 py-2 fw-semibold d-flex align-items-center justify-content-center gap-2">
+                                <i class="bi bi-box-arrow-in-right"></i>
+                                <span id="btnSubmitText" data-i18n="login_btn">ເຂົ້າສູ່ລະບົບ</span>
+                            </button>
+                        </form>
+
+                        <div class="mt-4 pt-3 border-top auth-subtext small d-flex align-items-center gap-2">
+                            <i class="bi bi-info-circle text-primary-token"></i>
+                            <span data-i18n="login_hint">ຫາກລືມລະຫັດຜ່ານ ຫຼື ຕ້ອງການຄວາມຊ່ວຍເຫຼືອ ກະລຸນາກົດປຸ່ມຕິດຕໍ່ຜູ້ດູແລລະບົບ</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center auth-subtext small">
+                    &copy; <span id="copyrightYear"></span> <span data-i18n="brand_name">ລະບົບຈັດການຮ້ານລ້າງລົດ</span>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- ກ່ອງແຊັດຕິດຕໍ່ທີມງານຊ່ວຍເຫຼືອ ມຸມຂວາລຸ່ມ (Messenger Style) -->
+    <aside class="support-chat-widget" id="supportChatWidget" aria-label="ແຊັດຕິດຕໍ່ທີມງານຊ່ວຍເຫຼືອ">
+        <div class="support-chat-header">
+            <div class="d-flex align-items-center gap-2">
+                <div class="support-chat-avatar">
+                    <i class="bi bi-headset"></i>
+                </div>
+                <div>
+                    <div class="fw-semibold small" data-i18n="chat_title">ທີມງານຊ່ວຍເຫຼືອ</div>
+                    <div class="support-chat-status">
+                        <span class="support-status-dot"></span>
+                        <span data-i18n="chat_online">ພ້ອມໃຫ້ບໍລິການ</span>
+                    </div>
+                </div>
+            </div>
+            <div class="d-flex align-items-center gap-1">
+                <a href="#" id="directWhatsappLink" target="_blank" rel="noopener noreferrer" class="support-header-btn" title="ຕິດຕໍ່ຜ່ານວັອດແອັບ">
+                    <i class="bi bi-whatsapp"></i>
+                </a>
+                <button type="button" class="support-header-btn" id="btnCloseSupportChat" aria-label="ປິດ">
+                    <i class="bi bi-x-lg"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="support-chat-messages" id="supportChatMessages"></div>
+
+        <div class="support-quick-replies" id="supportQuickReplies"></div>
+
+        <div class="support-chat-footer">
+            <form id="supportChatForm" class="support-chat-form" novalidate>
+                <input type="text" id="supportChatInput" class="form-control"
+                       placeholder="ພິມຂໍ້ຄວາມຫາທີມງານ..." autocomplete="off">
+                <button type="submit" class="btn btn-primary support-send-btn" aria-label="ສົ່ງຂໍ້ຄວາມ">
+                    <i class="bi bi-send-fill"></i>
+                </button>
+            </form>
+        </div>
+    </aside>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+    <script src="/public/shared/js/api.js"></script>
+    <script src="/public/shared/js/ui.js"></script>
+    <script src="/public/features/auth/login.js"></script>
+</body>
+</html>
